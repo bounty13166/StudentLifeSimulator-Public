@@ -1,0 +1,48 @@
+# Frost Market
+# Set the horizontal extent of the stage.
+width 3450
+# Place the player at the stage entrance.
+spawn 105 556
+# Define solid terrain with top-left coordinates, width and height.
+platform 0 618 890 125
+platform 1030 618 940 125
+platform 2125 618 1325 125
+# Place one-way surfaces the player can land on from above.
+ledge 360 492 180 24
+ledge 650 472 173 24
+ledge 1090 488 175 24
+ledge 1370 466 176 24
+ledge 1650 495 185 24
+ledge 2220 482 171 24
+ledge 2520 472 178 24
+ledge 2920 484 175 24
+# Mark areas that damage the player on contact.
+hazard 1340 594 102 24
+hazard 2730 592 100 26
+# Place a checkpoint that updates the respawn position when touched.
+checkpoint 1130 556
+checkpoint 2190 556
+# Place collectible items with their configured amounts.
+pickup lotus 205 570 23
+pickup life 1100 570 2
+pickup lotus 1540 570 18
+pickup jump 1715 448 5
+pickup life 2250 570 2
+pickup lotus 2420 570 18
+pickup shield 2550 425 5
+pickup life 2960 570 2
+# Set the contents and positions of breakable crates.
+crate golden 425 446 0
+crate nutella 2970 438 3
+# Spawn the named enemy types at these coordinates.
+enemy jar 475 559
+enemy icecream 744 541
+enemy ashtota 1160 438
+enemy konafa 1430 417
+enemy icecream 1700 541
+enemy croissant 1915 563
+enemy icecream 2370 541
+enemy jar 2660 559
+enemy icecream 3130 541
+# Place the trigger area for clearing the stage.
+exit 3300 504 86 114

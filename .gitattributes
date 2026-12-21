@@ -1,0 +1,9 @@
+# Preserve the binary contents of documents, archives, artwork, audio and fonts.
+*.pdf binary
+*.pptx binary
+*.docx binary
+*.zip binary
+*.png binary
+*.ico binary
+*.wav binary
+*.ttf binary

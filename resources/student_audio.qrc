@@ -1,0 +1,15 @@
+<RCC>
+    <!-- Expose room and activity sounds under their runtime audio aliases. -->
+    <qresource prefix="/audio">
+        <file alias="step.wav">audio/step.wav</file>
+        <file alias="step_right.wav">audio/step_right.wav</file>
+        <file alias="eat.wav">audio/eat.wav</file>
+        <file alias="study.wav">audio/study.wav</file>
+        <file alias="hall.wav">audio/hall.wav</file>
+        <file alias="phone.wav">audio/phone.wav</file>
+        <file alias="sleep.wav">audio/sleep.wav</file>
+        <file alias="yard.wav">audio/yard.wav</file>
+        <file alias="ball.wav">audio/ball.wav</file>
+        <file alias="dog.wav">audio/dog.wav</file>
+    </qresource>
+</RCC>

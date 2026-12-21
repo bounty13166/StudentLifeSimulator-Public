@@ -1,0 +1,10 @@
+# Exclude local build output and editor settings.
+/build*/
+/.qtcreator/
+*.user
+# Exclude Python bytecode, office lock files and machine-local work directories.
+__pycache__/
+*.pyc
+~$*
+/.local/
+/games/pistachio/.local/

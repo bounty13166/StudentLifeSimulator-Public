@@ -1,0 +1,55 @@
+# Set the horizontal extent of the stage.
+width 4750
+# Place the player at the stage entrance.
+spawn 108 556
+# Define solid terrain with top-left coordinates, width and height.
+platform 0 618 895 125
+platform 1050 618 1070 125
+platform 2285 618 945 125
+platform 3410 618 1340 125
+# Place one-way surfaces the player can land on from above.
+ledge 490 488 175 24
+ledge 1280 468 165 24
+ledge 1810 495 158 24
+ledge 2540 461 170 24
+ledge 3070 495 117 24
+ledge 3630 480 155 24
+ledge 4150 457 210 24
+# Mark areas that damage the player on contact.
+hazard 1515 593 124 25
+hazard 2770 593 125 25
+hazard 3910 594 118 24
+# Place collectible items with their configured amounts.
+pickup lotus 232 570 14
+pickup nutella 590 439 4
+pickup life 1200 570 2
+pickup lotus 1965 570 15
+pickup nutella 2400 570 4
+pickup life 2440 570 2
+pickup life 2670 413 1
+pickup life 3590 570 2
+pickup lotus 3590 517 20
+pickup life 3677 431 1
+pickup nutella 4210 408 5
+# Place a checkpoint that updates the respawn position when touched.
+checkpoint 2340 556
+# Spawn the named enemy types at these coordinates.
+enemy ashtota 463 568
+enemy croissant 770 563
+enemy konafa 1350 419
+enemy icecream 1712 541
+enemy croissant 2010 563
+enemy icecream 2575 541
+enemy dubai 3100 544
+enemy konafa 3650 431
+enemy croissant 3820 563
+enemy dubai 4300 544
+enemy ashtota 4460 568
+# Place the trigger area for clearing the stage.
+exit 4580 504 86 114
+# Place collectible items with their configured amounts.
+pickup jump 510 446 7
+pickup shield 1900 453 6
+pickup golden 3137 453 0
+# Set the contents and positions of breakable crates.
+crate star 2605 415 100

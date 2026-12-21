@@ -1,0 +1,44 @@
+# x/y are top-left and y grows downward. Player spawn stands 62 px above floor.
+# Set the horizontal extent of the stage.
+width 3850
+# Place the player at the stage entrance.
+spawn 105 556
+# Define solid terrain with top-left coordinates, width and height.
+platform 0 618 900 125
+platform 1040 618 780 125
+platform 1950 618 850 125
+platform 2960 618 890 125
+# Place one-way surfaces the player can land on from above.
+ledge 500 498 220 26
+ledge 1280 490 175 26
+ledge 2180 475 235 26
+ledge 2670 506 96 24
+ledge 3160 470 207 24
+# Mark areas that damage the player on contact.
+hazard 2480 594 112 24
+# Place collectible items with their configured amounts.
+pickup knife 350 570 0
+pickup life 1100 570 1
+pickup lotus 1516 570 19
+pickup life 2330 425 1
+pickup lotus 3015 570 14
+# Place a checkpoint that updates the respawn position when touched.
+checkpoint 2010 556
+# Spawn the named enemy types at these coordinates.
+enemy jar 622 559
+enemy jar 1240 559
+enemy ashtota 1660 568
+enemy jar 2290 559
+enemy ashtota 2732 568
+enemy konafa 3225 421
+enemy jar 3560 559
+# Place the trigger area for clearing the stage.
+exit 3690 504 86 114
+# Place collectible items with their configured amounts.
+pickup life 554 451 2
+pickup speed 1320 448 6
+pickup key 2250 433 1
+# Set the contents and positions of breakable crates.
+crate pistachio 630 452 0
+# Place crates that consume a key to release their contents.
+locked_crate golden 3280 424 0

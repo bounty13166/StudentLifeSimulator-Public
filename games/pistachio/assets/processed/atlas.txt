@@ -1,0 +1,259 @@
+pistachio-atlas 1
+player/idle player/idle.png 6 1 4
+0 0 106 74 53 72
+106 0 106 74 53 72
+212 0 106 74 53 72
+318 0 106 74 53 72
+player/run player/run.png 12 1 5
+0 0 106 74 53 72
+106 0 106 74 53 72
+212 0 106 74 53 72
+318 0 106 74 53 72
+424 0 106 74 53 72
+player/jump player/jump.png 8 0 4
+0 0 106 74 53 72
+106 0 106 74 53 72
+212 0 106 74 53 72
+318 0 106 74 53 72
+player/knife_attack player/knife_attack.png 18 0 3
+0 0 106 74 53 72
+106 0 106 74 53 72
+212 0 106 74 53 72
+player/gun_attack player/gun_attack.png 18 0 4
+0 0 106 74 53 72
+106 0 106 74 53 72
+212 0 106 74 53 72
+318 0 106 74 53 72
+player/hurt player/hurt.png 8 0 2
+0 0 106 74 53 72
+106 0 106 74 53 72
+player/death player/death.png 9 0 3
+0 0 106 74 53 72
+106 0 106 74 53 72
+212 0 106 74 53 72
+player/punch player/punch.png 19 0 3
+0 0 106 74 53 72
+106 0 106 74 53 72
+212 0 106 74 53 72
+player/throw player/throw.png 14 0 2
+0 0 106 74 53 72
+106 0 106 74 53 72
+jar/idle jar/idle.png 4 1 2
+0 0 100 78 50 76
+100 0 100 78 50 76
+jar/run jar/run.png 9 1 4
+0 0 100 78 50 76
+100 0 100 78 50 76
+200 0 100 78 50 76
+300 0 100 78 50 76
+jar/jump jar/jump.png 8 0 2
+0 0 100 78 50 76
+100 0 100 78 50 76
+jar/attack jar/attack.png 8 0 2
+0 0 100 78 50 76
+100 0 100 78 50 76
+jar/hurt jar/hurt.png 7 0 1
+0 0 100 78 50 76
+jar/death jar/death.png 11 0 4
+0 0 100 78 50 76
+100 0 100 78 50 76
+200 0 100 78 50 76
+300 0 100 78 50 76
+ashtota/idle ashtota/idle.png 4 1 1
+0 0 100 78 50 76
+ashtota/run ashtota/run.png 9 1 4
+0 0 100 78 50 76
+100 0 100 78 50 76
+200 0 100 78 50 76
+300 0 100 78 50 76
+ashtota/jump ashtota/jump.png 8 0 2
+0 0 100 78 50 76
+100 0 100 78 50 76
+ashtota/attack ashtota/attack.png 8 0 2
+0 0 100 78 50 76
+100 0 100 78 50 76
+ashtota/hurt ashtota/hurt.png 7 0 1
+0 0 100 78 50 76
+ashtota/death ashtota/death.png 11 0 4
+0 0 100 78 50 76
+100 0 100 78 50 76
+200 0 100 78 50 76
+300 0 100 78 50 76
+konafa/idle konafa/idle.png 4 1 1
+0 0 100 78 50 76
+konafa/run konafa/run.png 9 1 4
+0 0 100 78 50 76
+100 0 100 78 50 76
+200 0 100 78 50 76
+300 0 100 78 50 76
+konafa/jump konafa/jump.png 8 0 2
+0 0 100 78 50 76
+100 0 100 78 50 76
+konafa/attack konafa/attack.png 8 0 2
+0 0 100 78 50 76
+100 0 100 78 50 76
+konafa/hurt konafa/hurt.png 7 0 1
+0 0 100 78 50 76
+konafa/death konafa/death.png 11 0 4
+0 0 100 78 50 76
+100 0 100 78 50 76
+200 0 100 78 50 76
+300 0 100 78 50 76
+croissant/idle croissant/idle.png 4 1 1
+0 0 100 78 50 76
+croissant/run croissant/run.png 9 1 4
+0 0 100 78 50 76
+100 0 100 78 50 76
+200 0 100 78 50 76
+300 0 100 78 50 76
+croissant/jump croissant/jump.png 8 0 2
+0 0 100 78 50 76
+100 0 100 78 50 76
+croissant/attack croissant/attack.png 8 0 2
+0 0 100 78 50 76
+100 0 100 78 50 76
+croissant/hurt croissant/hurt.png 7 0 1
+0 0 100 78 50 76
+croissant/death croissant/death.png 11 0 4
+0 0 100 78 50 76
+100 0 100 78 50 76
+200 0 100 78 50 76
+300 0 100 78 50 76
+icecream/idle icecream/idle.png 4 1 1
+0 0 100 78 50 76
+icecream/run icecream/run.png 9 1 3
+0 0 100 78 50 76
+100 0 100 78 50 76
+200 0 100 78 50 76
+icecream/jump icecream/jump.png 8 0 2
+0 0 100 78 50 76
+100 0 100 78 50 76
+icecream/attack icecream/attack.png 8 0 2
+0 0 100 78 50 76
+100 0 100 78 50 76
+icecream/hurt icecream/hurt.png 7 0 1
+0 0 100 78 50 76
+icecream/death icecream/death.png 11 0 4
+0 0 100 78 50 76
+100 0 100 78 50 76
+200 0 100 78 50 76
+300 0 100 78 50 76
+dubai/idle dubai/idle.png 4 1 1
+0 0 100 78 50 76
+dubai/run dubai/run.png 9 1 4
+0 0 100 78 50 76
+100 0 100 78 50 76
+200 0 100 78 50 76
+300 0 100 78 50 76
+dubai/jump dubai/jump.png 8 0 2
+0 0 100 78 50 76
+100 0 100 78 50 76
+dubai/attack dubai/attack.png 8 0 2
+0 0 100 78 50 76
+100 0 100 78 50 76
+dubai/hurt dubai/hurt.png 7 0 1
+0 0 100 78 50 76
+dubai/death dubai/death.png 11 0 4
+0 0 100 78 50 76
+100 0 100 78 50 76
+200 0 100 78 50 76
+300 0 100 78 50 76
+king/idle king/idle.png 4 1 1
+0 0 212 152 106 150
+king/run king/run.png 9 1 3
+0 0 212 152 106 150
+212 0 212 152 106 150
+424 0 212 152 106 150
+king/jump king/jump.png 8 0 2
+0 0 212 152 106 150
+212 0 212 152 106 150
+king/attack king/attack.png 8 0 2
+0 0 212 152 106 150
+212 0 212 152 106 150
+king/hurt king/hurt.png 7 0 1
+0 0 212 152 106 150
+king/death king/death.png 11 0 4
+0 0 212 152 106 150
+212 0 212 152 106 150
+424 0 212 152 106 150
+636 0 212 152 106 150
+effects/gun effects/gun.png 22 0 4
+0 0 89 73 44 73
+89 0 89 73 44 73
+178 0 89 73 44 73
+267 0 89 73 44 73
+effects/slash effects/slash.png 18 0 2
+0 0 52 50 26 50
+52 0 52 50 26 50
+effects/bomb effects/bomb.png 12 0 3
+0 0 107 98 53 98
+107 0 107 98 53 98
+214 0 107 98 53 98
+weapons/lotus_gun weapons/lotus_gun.png 1 1 1
+0 0 103 63 51 63
+weapons/knife weapons/knife.png 1 1 1
+0 0 68 52 34 52
+items/pistachio items/pistachio.png 1 1 1
+0 0 56 55 28 55
+items/golden items/golden.png 1 1 1
+0 0 56 55 28 55
+items/health items/health.png 1 1 1
+0 0 59 52 29 52
+items/ammo items/ammo.png 1 1 1
+0 0 66 56 33 56
+items/bomb items/bomb.png 1 1 1
+0 0 114 128 57 128
+items/speed items/speed.png 1 1 1
+0 0 56 59 28 59
+items/jump items/jump.png 1 1 1
+0 0 57 59 28 59
+items/shield items/shield.png 1 1 1
+0 0 51 60 25 60
+items/star items/star.png 1 1 1
+0 0 64 63 32 63
+items/key items/key.png 1 1 1
+0 0 50 60 25 60
+items/checkpoint items/checkpoint.png 1 1 1
+0 0 65 78 32 78
+ui/logo ui/logo.png 1 1 1
+0 0 263 152 131 152
+items/max_health items/max_health.png 1 1 1
+0 0 58 52 29 52
+tiles/grass tiles/grass.png 1 1 1
+0 0 72 67 36 67
+tiles/stone tiles/stone.png 1 1 1
+0 0 69 66 34 66
+tiles/brick tiles/brick.png 1 1 1
+0 0 70 66 35 66
+tiles/sand tiles/sand.png 1 1 1
+0 0 63 66 31 66
+tiles/crate tiles/crate.png 1 1 1
+0 0 63 66 31 66
+tiles/mystery tiles/mystery.png 1 1 1
+0 0 60 64 30 64
+tiles/nut_block tiles/nut_block.png 1 1 1
+0 0 62 63 31 63
+tiles/spikes tiles/spikes.png 1 1 1
+0 0 88 46 44 46
+tiles/honey tiles/honey.png 1 1 1
+0 0 80 61 40 61
+tiles/ledge tiles/ledge.png 1 1 1
+0 0 169 65 84 65
+tiles/island tiles/island.png 1 1 1
+0 0 87 67 43 67
+tiles/beam tiles/beam.png 1 1 1
+0 0 100 59 50 59
+tiles/ladder tiles/ladder.png 1 1 1
+0 0 46 76 23 76
+tiles/sign tiles/sign.png 1 1 1
+0 0 62 67 31 67
+tiles/banner tiles/banner.png 1 1 1
+0 0 47 79 23 79
+tiles/exit tiles/exit.png 1 1 1
+0 0 77 82 38 82
+backgrounds/street backgrounds/street.png 1 1 1
+0 0 317 173 158.5 173
+backgrounds/factory backgrounds/factory.png 1 1 1
+0 0 327 181 163.5 181
+backgrounds/palace backgrounds/palace.png 1 1 1
+0 0 319 181 159.5 181

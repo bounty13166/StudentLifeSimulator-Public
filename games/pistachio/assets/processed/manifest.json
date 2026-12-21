@@ -1,0 +1,2661 @@
+{
+  "version": 1,
+  "animations": {
+    "player/idle": {
+      "file": "player/idle.png",
+      "fps": 6,
+      "loop": true,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            106,
+            74
+          ],
+          "pivot": [
+            53,
+            72
+          ]
+        },
+        {
+          "rect": [
+            106,
+            0,
+            106,
+            74
+          ],
+          "pivot": [
+            53,
+            72
+          ]
+        },
+        {
+          "rect": [
+            212,
+            0,
+            106,
+            74
+          ],
+          "pivot": [
+            53,
+            72
+          ]
+        },
+        {
+          "rect": [
+            318,
+            0,
+            106,
+            74
+          ],
+          "pivot": [
+            53,
+            72
+          ]
+        }
+      ]
+    },
+    "player/run": {
+      "file": "player/run.png",
+      "fps": 12,
+      "loop": true,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            106,
+            74
+          ],
+          "pivot": [
+            53,
+            72
+          ]
+        },
+        {
+          "rect": [
+            106,
+            0,
+            106,
+            74
+          ],
+          "pivot": [
+            53,
+            72
+          ]
+        },
+        {
+          "rect": [
+            212,
+            0,
+            106,
+            74
+          ],
+          "pivot": [
+            53,
+            72
+          ]
+        },
+        {
+          "rect": [
+            318,
+            0,
+            106,
+            74
+          ],
+          "pivot": [
+            53,
+            72
+          ]
+        },
+        {
+          "rect": [
+            424,
+            0,
+            106,
+            74
+          ],
+          "pivot": [
+            53,
+            72
+          ]
+        }
+      ]
+    },
+    "player/jump": {
+      "file": "player/jump.png",
+      "fps": 8,
+      "loop": false,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            106,
+            74
+          ],
+          "pivot": [
+            53,
+            72
+          ]
+        },
+        {
+          "rect": [
+            106,
+            0,
+            106,
+            74
+          ],
+          "pivot": [
+            53,
+            72
+          ]
+        },
+        {
+          "rect": [
+            212,
+            0,
+            106,
+            74
+          ],
+          "pivot": [
+            53,
+            72
+          ]
+        },
+        {
+          "rect": [
+            318,
+            0,
+            106,
+            74
+          ],
+          "pivot": [
+            53,
+            72
+          ]
+        }
+      ]
+    },
+    "player/knife_attack": {
+      "file": "player/knife_attack.png",
+      "fps": 18,
+      "loop": false,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            106,
+            74
+          ],
+          "pivot": [
+            53,
+            72
+          ]
+        },
+        {
+          "rect": [
+            106,
+            0,
+            106,
+            74
+          ],
+          "pivot": [
+            53,
+            72
+          ]
+        },
+        {
+          "rect": [
+            212,
+            0,
+            106,
+            74
+          ],
+          "pivot": [
+            53,
+            72
+          ]
+        }
+      ]
+    },
+    "player/gun_attack": {
+      "file": "player/gun_attack.png",
+      "fps": 18,
+      "loop": false,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            106,
+            74
+          ],
+          "pivot": [
+            53,
+            72
+          ]
+        },
+        {
+          "rect": [
+            106,
+            0,
+            106,
+            74
+          ],
+          "pivot": [
+            53,
+            72
+          ]
+        },
+        {
+          "rect": [
+            212,
+            0,
+            106,
+            74
+          ],
+          "pivot": [
+            53,
+            72
+          ]
+        },
+        {
+          "rect": [
+            318,
+            0,
+            106,
+            74
+          ],
+          "pivot": [
+            53,
+            72
+          ]
+        }
+      ]
+    },
+    "player/hurt": {
+      "file": "player/hurt.png",
+      "fps": 8,
+      "loop": false,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            106,
+            74
+          ],
+          "pivot": [
+            53,
+            72
+          ]
+        },
+        {
+          "rect": [
+            106,
+            0,
+            106,
+            74
+          ],
+          "pivot": [
+            53,
+            72
+          ]
+        }
+      ]
+    },
+    "player/death": {
+      "file": "player/death.png",
+      "fps": 9,
+      "loop": false,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            106,
+            74
+          ],
+          "pivot": [
+            53,
+            72
+          ]
+        },
+        {
+          "rect": [
+            106,
+            0,
+            106,
+            74
+          ],
+          "pivot": [
+            53,
+            72
+          ]
+        },
+        {
+          "rect": [
+            212,
+            0,
+            106,
+            74
+          ],
+          "pivot": [
+            53,
+            72
+          ]
+        }
+      ]
+    },
+    "player/punch": {
+      "file": "player/punch.png",
+      "fps": 19,
+      "loop": false,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            106,
+            74
+          ],
+          "pivot": [
+            53,
+            72
+          ]
+        },
+        {
+          "rect": [
+            106,
+            0,
+            106,
+            74
+          ],
+          "pivot": [
+            53,
+            72
+          ]
+        },
+        {
+          "rect": [
+            212,
+            0,
+            106,
+            74
+          ],
+          "pivot": [
+            53,
+            72
+          ]
+        }
+      ]
+    },
+    "player/throw": {
+      "file": "player/throw.png",
+      "fps": 14,
+      "loop": false,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            106,
+            74
+          ],
+          "pivot": [
+            53,
+            72
+          ]
+        },
+        {
+          "rect": [
+            106,
+            0,
+            106,
+            74
+          ],
+          "pivot": [
+            53,
+            72
+          ]
+        }
+      ]
+    },
+    "jar/idle": {
+      "file": "jar/idle.png",
+      "fps": 4,
+      "loop": true,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        },
+        {
+          "rect": [
+            100,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        }
+      ]
+    },
+    "jar/run": {
+      "file": "jar/run.png",
+      "fps": 9,
+      "loop": true,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        },
+        {
+          "rect": [
+            100,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        },
+        {
+          "rect": [
+            200,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        },
+        {
+          "rect": [
+            300,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        }
+      ]
+    },
+    "jar/jump": {
+      "file": "jar/jump.png",
+      "fps": 8,
+      "loop": false,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        },
+        {
+          "rect": [
+            100,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        }
+      ]
+    },
+    "jar/attack": {
+      "file": "jar/attack.png",
+      "fps": 8,
+      "loop": false,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        },
+        {
+          "rect": [
+            100,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        }
+      ]
+    },
+    "jar/hurt": {
+      "file": "jar/hurt.png",
+      "fps": 7,
+      "loop": false,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        }
+      ]
+    },
+    "jar/death": {
+      "file": "jar/death.png",
+      "fps": 11,
+      "loop": false,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        },
+        {
+          "rect": [
+            100,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        },
+        {
+          "rect": [
+            200,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        },
+        {
+          "rect": [
+            300,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        }
+      ]
+    },
+    "ashtota/idle": {
+      "file": "ashtota/idle.png",
+      "fps": 4,
+      "loop": true,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        }
+      ]
+    },
+    "ashtota/run": {
+      "file": "ashtota/run.png",
+      "fps": 9,
+      "loop": true,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        },
+        {
+          "rect": [
+            100,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        },
+        {
+          "rect": [
+            200,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        },
+        {
+          "rect": [
+            300,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        }
+      ]
+    },
+    "ashtota/jump": {
+      "file": "ashtota/jump.png",
+      "fps": 8,
+      "loop": false,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        },
+        {
+          "rect": [
+            100,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        }
+      ]
+    },
+    "ashtota/attack": {
+      "file": "ashtota/attack.png",
+      "fps": 8,
+      "loop": false,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        },
+        {
+          "rect": [
+            100,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        }
+      ]
+    },
+    "ashtota/hurt": {
+      "file": "ashtota/hurt.png",
+      "fps": 7,
+      "loop": false,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        }
+      ]
+    },
+    "ashtota/death": {
+      "file": "ashtota/death.png",
+      "fps": 11,
+      "loop": false,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        },
+        {
+          "rect": [
+            100,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        },
+        {
+          "rect": [
+            200,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        },
+        {
+          "rect": [
+            300,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        }
+      ]
+    },
+    "konafa/idle": {
+      "file": "konafa/idle.png",
+      "fps": 4,
+      "loop": true,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        }
+      ]
+    },
+    "konafa/run": {
+      "file": "konafa/run.png",
+      "fps": 9,
+      "loop": true,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        },
+        {
+          "rect": [
+            100,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        },
+        {
+          "rect": [
+            200,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        },
+        {
+          "rect": [
+            300,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        }
+      ]
+    },
+    "konafa/jump": {
+      "file": "konafa/jump.png",
+      "fps": 8,
+      "loop": false,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        },
+        {
+          "rect": [
+            100,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        }
+      ]
+    },
+    "konafa/attack": {
+      "file": "konafa/attack.png",
+      "fps": 8,
+      "loop": false,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        },
+        {
+          "rect": [
+            100,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        }
+      ]
+    },
+    "konafa/hurt": {
+      "file": "konafa/hurt.png",
+      "fps": 7,
+      "loop": false,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        }
+      ]
+    },
+    "konafa/death": {
+      "file": "konafa/death.png",
+      "fps": 11,
+      "loop": false,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        },
+        {
+          "rect": [
+            100,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        },
+        {
+          "rect": [
+            200,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        },
+        {
+          "rect": [
+            300,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        }
+      ]
+    },
+    "croissant/idle": {
+      "file": "croissant/idle.png",
+      "fps": 4,
+      "loop": true,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        }
+      ]
+    },
+    "croissant/run": {
+      "file": "croissant/run.png",
+      "fps": 9,
+      "loop": true,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        },
+        {
+          "rect": [
+            100,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        },
+        {
+          "rect": [
+            200,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        },
+        {
+          "rect": [
+            300,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        }
+      ]
+    },
+    "croissant/jump": {
+      "file": "croissant/jump.png",
+      "fps": 8,
+      "loop": false,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        },
+        {
+          "rect": [
+            100,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        }
+      ]
+    },
+    "croissant/attack": {
+      "file": "croissant/attack.png",
+      "fps": 8,
+      "loop": false,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        },
+        {
+          "rect": [
+            100,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        }
+      ]
+    },
+    "croissant/hurt": {
+      "file": "croissant/hurt.png",
+      "fps": 7,
+      "loop": false,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        }
+      ]
+    },
+    "croissant/death": {
+      "file": "croissant/death.png",
+      "fps": 11,
+      "loop": false,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        },
+        {
+          "rect": [
+            100,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        },
+        {
+          "rect": [
+            200,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        },
+        {
+          "rect": [
+            300,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        }
+      ]
+    },
+    "icecream/idle": {
+      "file": "icecream/idle.png",
+      "fps": 4,
+      "loop": true,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        }
+      ]
+    },
+    "icecream/run": {
+      "file": "icecream/run.png",
+      "fps": 9,
+      "loop": true,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        },
+        {
+          "rect": [
+            100,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        },
+        {
+          "rect": [
+            200,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        }
+      ]
+    },
+    "icecream/jump": {
+      "file": "icecream/jump.png",
+      "fps": 8,
+      "loop": false,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        },
+        {
+          "rect": [
+            100,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        }
+      ]
+    },
+    "icecream/attack": {
+      "file": "icecream/attack.png",
+      "fps": 8,
+      "loop": false,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        },
+        {
+          "rect": [
+            100,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        }
+      ]
+    },
+    "icecream/hurt": {
+      "file": "icecream/hurt.png",
+      "fps": 7,
+      "loop": false,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        }
+      ]
+    },
+    "icecream/death": {
+      "file": "icecream/death.png",
+      "fps": 11,
+      "loop": false,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        },
+        {
+          "rect": [
+            100,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        },
+        {
+          "rect": [
+            200,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        },
+        {
+          "rect": [
+            300,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        }
+      ]
+    },
+    "dubai/idle": {
+      "file": "dubai/idle.png",
+      "fps": 4,
+      "loop": true,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        }
+      ]
+    },
+    "dubai/run": {
+      "file": "dubai/run.png",
+      "fps": 9,
+      "loop": true,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        },
+        {
+          "rect": [
+            100,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        },
+        {
+          "rect": [
+            200,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        },
+        {
+          "rect": [
+            300,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        }
+      ]
+    },
+    "dubai/jump": {
+      "file": "dubai/jump.png",
+      "fps": 8,
+      "loop": false,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        },
+        {
+          "rect": [
+            100,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        }
+      ]
+    },
+    "dubai/attack": {
+      "file": "dubai/attack.png",
+      "fps": 8,
+      "loop": false,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        },
+        {
+          "rect": [
+            100,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        }
+      ]
+    },
+    "dubai/hurt": {
+      "file": "dubai/hurt.png",
+      "fps": 7,
+      "loop": false,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        }
+      ]
+    },
+    "dubai/death": {
+      "file": "dubai/death.png",
+      "fps": 11,
+      "loop": false,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        },
+        {
+          "rect": [
+            100,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        },
+        {
+          "rect": [
+            200,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        },
+        {
+          "rect": [
+            300,
+            0,
+            100,
+            78
+          ],
+          "pivot": [
+            50,
+            76
+          ]
+        }
+      ]
+    },
+    "king/idle": {
+      "file": "king/idle.png",
+      "fps": 4,
+      "loop": true,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            212,
+            152
+          ],
+          "pivot": [
+            106,
+            150
+          ]
+        }
+      ]
+    },
+    "king/run": {
+      "file": "king/run.png",
+      "fps": 9,
+      "loop": true,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            212,
+            152
+          ],
+          "pivot": [
+            106,
+            150
+          ]
+        },
+        {
+          "rect": [
+            212,
+            0,
+            212,
+            152
+          ],
+          "pivot": [
+            106,
+            150
+          ]
+        },
+        {
+          "rect": [
+            424,
+            0,
+            212,
+            152
+          ],
+          "pivot": [
+            106,
+            150
+          ]
+        }
+      ]
+    },
+    "king/jump": {
+      "file": "king/jump.png",
+      "fps": 8,
+      "loop": false,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            212,
+            152
+          ],
+          "pivot": [
+            106,
+            150
+          ]
+        },
+        {
+          "rect": [
+            212,
+            0,
+            212,
+            152
+          ],
+          "pivot": [
+            106,
+            150
+          ]
+        }
+      ]
+    },
+    "king/attack": {
+      "file": "king/attack.png",
+      "fps": 8,
+      "loop": false,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            212,
+            152
+          ],
+          "pivot": [
+            106,
+            150
+          ]
+        },
+        {
+          "rect": [
+            212,
+            0,
+            212,
+            152
+          ],
+          "pivot": [
+            106,
+            150
+          ]
+        }
+      ]
+    },
+    "king/hurt": {
+      "file": "king/hurt.png",
+      "fps": 7,
+      "loop": false,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            212,
+            152
+          ],
+          "pivot": [
+            106,
+            150
+          ]
+        }
+      ]
+    },
+    "king/death": {
+      "file": "king/death.png",
+      "fps": 11,
+      "loop": false,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            212,
+            152
+          ],
+          "pivot": [
+            106,
+            150
+          ]
+        },
+        {
+          "rect": [
+            212,
+            0,
+            212,
+            152
+          ],
+          "pivot": [
+            106,
+            150
+          ]
+        },
+        {
+          "rect": [
+            424,
+            0,
+            212,
+            152
+          ],
+          "pivot": [
+            106,
+            150
+          ]
+        },
+        {
+          "rect": [
+            636,
+            0,
+            212,
+            152
+          ],
+          "pivot": [
+            106,
+            150
+          ]
+        }
+      ]
+    },
+    "effects/gun": {
+      "file": "effects/gun.png",
+      "fps": 22,
+      "loop": false,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            89,
+            73
+          ],
+          "pivot": [
+            44,
+            73
+          ]
+        },
+        {
+          "rect": [
+            89,
+            0,
+            89,
+            73
+          ],
+          "pivot": [
+            44,
+            73
+          ]
+        },
+        {
+          "rect": [
+            178,
+            0,
+            89,
+            73
+          ],
+          "pivot": [
+            44,
+            73
+          ]
+        },
+        {
+          "rect": [
+            267,
+            0,
+            89,
+            73
+          ],
+          "pivot": [
+            44,
+            73
+          ]
+        }
+      ]
+    },
+    "effects/slash": {
+      "file": "effects/slash.png",
+      "fps": 18,
+      "loop": false,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            52,
+            50
+          ],
+          "pivot": [
+            26,
+            50
+          ]
+        },
+        {
+          "rect": [
+            52,
+            0,
+            52,
+            50
+          ],
+          "pivot": [
+            26,
+            50
+          ]
+        }
+      ]
+    },
+    "effects/bomb": {
+      "file": "effects/bomb.png",
+      "fps": 12,
+      "loop": false,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            107,
+            98
+          ],
+          "pivot": [
+            53,
+            98
+          ]
+        },
+        {
+          "rect": [
+            107,
+            0,
+            107,
+            98
+          ],
+          "pivot": [
+            53,
+            98
+          ]
+        },
+        {
+          "rect": [
+            214,
+            0,
+            107,
+            98
+          ],
+          "pivot": [
+            53,
+            98
+          ]
+        }
+      ]
+    },
+    "weapons/lotus_gun": {
+      "file": "weapons/lotus_gun.png",
+      "fps": 1,
+      "loop": true,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            103,
+            63
+          ],
+          "pivot": [
+            51,
+            63
+          ]
+        }
+      ]
+    },
+    "weapons/knife": {
+      "file": "weapons/knife.png",
+      "fps": 1,
+      "loop": true,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            68,
+            52
+          ],
+          "pivot": [
+            34,
+            52
+          ]
+        }
+      ]
+    },
+    "items/pistachio": {
+      "file": "items/pistachio.png",
+      "fps": 1,
+      "loop": true,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            56,
+            55
+          ],
+          "pivot": [
+            28,
+            55
+          ]
+        }
+      ]
+    },
+    "items/golden": {
+      "file": "items/golden.png",
+      "fps": 1,
+      "loop": true,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            56,
+            55
+          ],
+          "pivot": [
+            28,
+            55
+          ]
+        }
+      ]
+    },
+    "items/health": {
+      "file": "items/health.png",
+      "fps": 1,
+      "loop": true,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            59,
+            52
+          ],
+          "pivot": [
+            29,
+            52
+          ]
+        }
+      ]
+    },
+    "items/ammo": {
+      "file": "items/ammo.png",
+      "fps": 1,
+      "loop": true,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            66,
+            56
+          ],
+          "pivot": [
+            33,
+            56
+          ]
+        }
+      ]
+    },
+    "items/bomb": {
+      "file": "items/bomb.png",
+      "fps": 1,
+      "loop": true,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            114,
+            128
+          ],
+          "pivot": [
+            57,
+            128
+          ]
+        }
+      ]
+    },
+    "items/speed": {
+      "file": "items/speed.png",
+      "fps": 1,
+      "loop": true,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            56,
+            59
+          ],
+          "pivot": [
+            28,
+            59
+          ]
+        }
+      ]
+    },
+    "items/jump": {
+      "file": "items/jump.png",
+      "fps": 1,
+      "loop": true,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            57,
+            59
+          ],
+          "pivot": [
+            28,
+            59
+          ]
+        }
+      ]
+    },
+    "items/shield": {
+      "file": "items/shield.png",
+      "fps": 1,
+      "loop": true,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            51,
+            60
+          ],
+          "pivot": [
+            25,
+            60
+          ]
+        }
+      ]
+    },
+    "items/star": {
+      "file": "items/star.png",
+      "fps": 1,
+      "loop": true,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            64,
+            63
+          ],
+          "pivot": [
+            32,
+            63
+          ]
+        }
+      ]
+    },
+    "items/key": {
+      "file": "items/key.png",
+      "fps": 1,
+      "loop": true,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            50,
+            60
+          ],
+          "pivot": [
+            25,
+            60
+          ]
+        }
+      ]
+    },
+    "items/checkpoint": {
+      "file": "items/checkpoint.png",
+      "fps": 1,
+      "loop": true,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            65,
+            78
+          ],
+          "pivot": [
+            32,
+            78
+          ]
+        }
+      ]
+    },
+    "ui/logo": {
+      "file": "ui/logo.png",
+      "fps": 1,
+      "loop": true,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            263,
+            152
+          ],
+          "pivot": [
+            131,
+            152
+          ]
+        }
+      ]
+    },
+    "items/max_health": {
+      "file": "items/max_health.png",
+      "fps": 1,
+      "loop": true,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            58,
+            52
+          ],
+          "pivot": [
+            29,
+            52
+          ]
+        }
+      ]
+    },
+    "tiles/grass": {
+      "file": "tiles/grass.png",
+      "fps": 1,
+      "loop": true,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            72,
+            67
+          ],
+          "pivot": [
+            36,
+            67
+          ]
+        }
+      ]
+    },
+    "tiles/stone": {
+      "file": "tiles/stone.png",
+      "fps": 1,
+      "loop": true,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            69,
+            66
+          ],
+          "pivot": [
+            34,
+            66
+          ]
+        }
+      ]
+    },
+    "tiles/brick": {
+      "file": "tiles/brick.png",
+      "fps": 1,
+      "loop": true,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            70,
+            66
+          ],
+          "pivot": [
+            35,
+            66
+          ]
+        }
+      ]
+    },
+    "tiles/sand": {
+      "file": "tiles/sand.png",
+      "fps": 1,
+      "loop": true,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            63,
+            66
+          ],
+          "pivot": [
+            31,
+            66
+          ]
+        }
+      ]
+    },
+    "tiles/crate": {
+      "file": "tiles/crate.png",
+      "fps": 1,
+      "loop": true,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            63,
+            66
+          ],
+          "pivot": [
+            31,
+            66
+          ]
+        }
+      ]
+    },
+    "tiles/mystery": {
+      "file": "tiles/mystery.png",
+      "fps": 1,
+      "loop": true,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            60,
+            64
+          ],
+          "pivot": [
+            30,
+            64
+          ]
+        }
+      ]
+    },
+    "tiles/nut_block": {
+      "file": "tiles/nut_block.png",
+      "fps": 1,
+      "loop": true,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            62,
+            63
+          ],
+          "pivot": [
+            31,
+            63
+          ]
+        }
+      ]
+    },
+    "tiles/spikes": {
+      "file": "tiles/spikes.png",
+      "fps": 1,
+      "loop": true,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            88,
+            46
+          ],
+          "pivot": [
+            44,
+            46
+          ]
+        }
+      ]
+    },
+    "tiles/honey": {
+      "file": "tiles/honey.png",
+      "fps": 1,
+      "loop": true,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            80,
+            61
+          ],
+          "pivot": [
+            40,
+            61
+          ]
+        }
+      ]
+    },
+    "tiles/ledge": {
+      "file": "tiles/ledge.png",
+      "fps": 1,
+      "loop": true,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            169,
+            65
+          ],
+          "pivot": [
+            84,
+            65
+          ]
+        }
+      ]
+    },
+    "tiles/island": {
+      "file": "tiles/island.png",
+      "fps": 1,
+      "loop": true,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            87,
+            67
+          ],
+          "pivot": [
+            43,
+            67
+          ]
+        }
+      ]
+    },
+    "tiles/beam": {
+      "file": "tiles/beam.png",
+      "fps": 1,
+      "loop": true,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            100,
+            59
+          ],
+          "pivot": [
+            50,
+            59
+          ]
+        }
+      ]
+    },
+    "tiles/ladder": {
+      "file": "tiles/ladder.png",
+      "fps": 1,
+      "loop": true,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            46,
+            76
+          ],
+          "pivot": [
+            23,
+            76
+          ]
+        }
+      ]
+    },
+    "tiles/sign": {
+      "file": "tiles/sign.png",
+      "fps": 1,
+      "loop": true,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            62,
+            67
+          ],
+          "pivot": [
+            31,
+            67
+          ]
+        }
+      ]
+    },
+    "tiles/banner": {
+      "file": "tiles/banner.png",
+      "fps": 1,
+      "loop": true,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            47,
+            79
+          ],
+          "pivot": [
+            23,
+            79
+          ]
+        }
+      ]
+    },
+    "tiles/exit": {
+      "file": "tiles/exit.png",
+      "fps": 1,
+      "loop": true,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            77,
+            82
+          ],
+          "pivot": [
+            38,
+            82
+          ]
+        }
+      ]
+    },
+    "backgrounds/street": {
+      "file": "backgrounds/street.png",
+      "fps": 1,
+      "loop": true,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            317,
+            173
+          ],
+          "pivot": [
+            158.5,
+            173
+          ]
+        }
+      ]
+    },
+    "backgrounds/factory": {
+      "file": "backgrounds/factory.png",
+      "fps": 1,
+      "loop": true,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            327,
+            181
+          ],
+          "pivot": [
+            163.5,
+            181
+          ]
+        }
+      ]
+    },
+    "backgrounds/palace": {
+      "file": "backgrounds/palace.png",
+      "fps": 1,
+      "loop": true,
+      "frames": [
+        {
+          "rect": [
+            0,
+            0,
+            319,
+            181
+          ],
+          "pivot": [
+            159.5,
+            181
+          ]
+        }
+      ]
+    }
+  }
+}

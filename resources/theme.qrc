@@ -1,0 +1,2 @@
+<!-- Bundle the icon, stylesheet and font under the Qt theme prefix. -->
+<RCC><qresource prefix="/theme"><file>StudentLifeSimulator.ico</file><file>night.qss</file><file>WorkSans-Regular.ttf</file></qresource></RCC>

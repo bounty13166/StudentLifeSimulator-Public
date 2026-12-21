@@ -1,0 +1,27 @@
+#include <winver.h>
+// Embed the application icon in the Windows executable.
+1 ICON "StudentLifeSimulator.ico"
+// Set the numeric file and product versions for Windows.
+1 VERSIONINFO
+ FILEVERSION 0,2,0,0
+ PRODUCTVERSION 0,2,0,0
+ FILETYPE VFT_APP
+BEGIN
+    // Provide the product details shown in the executable's properties.
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "FileDescription", "StudentLifeSimulator\0"
+            VALUE "FileVersion", "0.2.0.0\0"
+            VALUE "ProductName", "StudentLifeSimulator\0"
+            VALUE "ProductVersion", "0.2.0.0\0"
+            VALUE "OriginalFilename", "StudentLifeSimulator.exe\0"
+        END
+    END
+    // Identify the language and code page used for those details.
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0409, 1200
+    END
+END

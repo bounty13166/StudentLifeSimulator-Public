@@ -1,0 +1,4 @@
+Activity and movement foley adapted from Kenney RPG Audio (CC0).
+https://kenney.nl/assets/rpg-audio
+https://creativecommons.org/publicdomain/zero/1.0/
+Source files: footstep_0, footstep_1, book_flip_1, cloth_2, metal_pot_1, drop_leather, belt_handle_1.

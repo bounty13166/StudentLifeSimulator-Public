@@ -1,0 +1,39 @@
+/* Set the main window and menu colors. */
+QMainWindow, QMenuBar, QMenu { background: #152927; color: #ecedef; }
+QMenuBar::item:selected, QMenu::item:selected { background: #38574d; }
+QMainWindow::separator { background: #152927; width: 8px; height: 8px; }
+/* Style dock titles and their content cards. */
+QDockWidget { color: #edc67b; font-weight: bold; }
+QDockWidget::title { background: #223b37; border-top-left-radius: 8px; border-top-right-radius: 8px; padding: 9px 12px; }
+QWidget#card { background: #1b322f; border-bottom-left-radius: 8px; border-bottom-right-radius: 8px; }
+/* Distinguish headings from ordinary labels. */
+QLabel { color: #dce7df; }
+QLabel#heading { color: #fff2cf; font-size: 24px; }
+/* Style the default, focused and disabled button states. */
+QPushButton { color: #fff2cf; background: #304d45; border: 1px solid #608074; border-radius: 6px; padding: 8px 16px; }
+QPushButton:hover, QPushButton:focus { border-color: #edc67b; }
+QPushButton:disabled { color: #8190a6; background: #1b293b; border-color: #304055; }
+/* Set the event log's text and background colors. */
+QPlainTextEdit { color: #dbe7ed; background: #162233; border: none; padding: 6px; }
+/* Draw need meters with a contrasting filled segment. */
+QProgressBar { background: #304d45; border: none; border-radius: 3px; }
+QProgressBar::chunk { background: #edc67b; border-radius: 3px; }
+/* Style the speed selector. */
+QComboBox { background: #304d45; color: #fff2cf; padding: 6px; }
+
+/* Make tooltip text legible on a light background. */
+QToolTip { background: #fff5df; color: #233b35; border: 1px solid #b6a47f; padding: 4px; }
+/* Set menu spacing and the dropdown selection color. */
+QMenu::item { padding: 5px 18px; }
+QComboBox QAbstractItemView { background: #223b37; color: #fff2cf; selection-background-color: #436758; }
+
+/* Set menu bar spacing and its lower border. */
+QMenuBar { padding: 4px 8px; border-bottom: 1px solid #456057; }
+QMenuBar::item { padding: 5px 12px; border-radius: 6px; }
+/* Highlight the brand label and display-mode control. */
+QLabel#brand { color: #eed6a3; font-weight: bold; padding: 2px 12px; }
+QToolButton#displayMode { background: #2c493f; border: 1px solid #678173; border-radius: 6px; color: #fff1ce; padding: 3px 12px; }
+/* Show hover and press feedback and outline the status cards. */
+QToolButton#displayMode:hover { background: #426555; }
+QPushButton:pressed { background: #203d34; }
+QWidget#card { border: 1px solid #3e5d51; border-radius: 8px; }
